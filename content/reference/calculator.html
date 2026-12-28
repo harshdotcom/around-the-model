@@ -1,0 +1,41 @@
+<article class="calc"><header class="lh"><p class="where">Reference</p><h1>Calculators</h1><p class="lead">The sums from part 2, done for you. Work one out by hand first. Then use these to try "what if".</p>
+<nav class="toc scroll" aria-label="On this page"><a href="#memory">Memory and speed</a><a href="#money">Rent or own</a><a href="#queue">Queues</a></nav></header>
+<noscript><p>This page needs JavaScript. The same formulas are in the lessons <a href="weights-memory.html">Memory for the weights</a>, <a href="kv-cache.html">The KV cache by hand</a>, <a href="api-or-own.html">Rent or own</a> and <a href="queues.html">Queues</a>.</p></noscript>
+<section data-calc="memory"><h2 id="memory">Memory and speed</h2>
+<p>How big a machine does a model need, and what is the fastest it can write for one user? From <a href="weights-memory.html">Memory for the weights</a>, <a href="kv-cache.html">The KV cache by hand</a> and <a href="speed-limit.html">The speed limit</a>.</p>
+<p><label>Start from <select data-preset></select></label></p>
+<div class="fields">
+<label>Parameters, all (billions)<input name="total" type="number" min="0" step="any" value="8"></label>
+<label>Parameters used per token (billions)<input name="active" type="number" min="0" step="any" value="8"></label>
+<label>Bits per weight<input name="bits" type="number" min="1" step="any" value="16"></label>
+<label>Layers<input name="layers" type="number" min="1" value="40"></label>
+<label>KV heads<input name="heads" type="number" min="1" value="8"></label>
+<label>Size of one head<input name="dim" type="number" min="1" value="128"></label>
+<label>Bytes per KV number<input name="kvb" type="number" min="0.5" step="any" value="2"></label>
+<label>Tokens per conversation<input name="ctx" type="number" min="1" value="16000"></label>
+<label>Conversations at once<input name="users" type="number" min="1" value="20"></label>
+<label>Memory of one GPU (GB)<input name="gpu" type="number" min="1" step="any" value="80"></label>
+<label>Its bandwidth (GB/s)<input name="bw" type="number" min="1" step="any" value="3350"></label>
+<label>Share of memory you may fill (%)<input name="fill" type="number" min="1" max="100" value="90"></label></div>
+<div class="answer" aria-live="polite"></div></section>
+<section data-calc="money"><h2 id="money">Rent or own</h2>
+<p>What does a month cost by the token, and what by the hour? From <a href="price.html">What a call costs</a> and <a href="api-or-own.html">Rent or own</a>. Use one currency for all prices.</p>
+<div class="fields">
+<label>Requests per day<input name="req" type="number" min="0" value="20000"></label>
+<label>Input tokens per request<input name="inp" type="number" min="0" value="3000"></label>
+<label>Share of input read from cache (%)<input name="hit" type="number" min="0" max="100" value="60"></label>
+<label>Output tokens per request<input name="out" type="number" min="0" value="400"></label>
+<label>Price per million input<input name="pin" type="number" min="0" step="any" value="0.5"></label>
+<label>Price per million cached input<input name="pc" type="number" min="0" step="any" value="0.05"></label>
+<label>Price per million output<input name="pout" type="number" min="0" step="any" value="2"></label>
+<label>GPUs you rent<input name="gpus" type="number" min="0" value="2"></label>
+<label>Price per GPU hour<input name="gph" type="number" min="0" step="any" value="4"></label>
+<label>People and other costs per month<input name="people" type="number" min="0" step="any" value="3000"></label></div>
+<div class="answer" aria-live="polite"></div></section>
+<section data-calc="queue"><h2 id="queue">Queues</h2>
+<p>How long do people wait when the load goes up? From <a href="queues.html">Queues</a>. The formula assumes that people arrive at random and that work takes random time, which is a fair first guess.</p>
+<div class="fields">
+<label>Requests per second<input name="rate" type="number" min="0" step="any" value="4"></label>
+<label>Seconds of work per request<input name="work" type="number" min="0.001" step="any" value="3"></label>
+<label>Places that work at the same time<input name="slots" type="number" min="1" value="16"></label></div>
+<div class="answer" aria-live="polite"></div></section></article>

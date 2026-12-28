@@ -1,0 +1,885 @@
+{
+ "version": "Python 3.13.18",
+ "count": {
+  "run": 215,
+  "shell": 4
+ },
+ "examples": {
+  "003604b96eae8d1d": {
+   "stdout": "district administration          take the basis as it is, and build test and search for your subject\nuniversity for a small language  adapt an open basis to the language, and publish the test\ndata protection authority        take a fully open model (weights, code, data description) and adapt it\nconsortium of states             own model, but only together with others\n",
+   "stderr": ""
+  },
+  "01f05f52c61f3a47": {
+   "stdout": "goes out: <NAME_3> (<MAIL_1>, <PHONE_2>) asks about order 1723. My neighbour, the judge at the corner house, saw the parcel.\ncomes back: Dear Asha Rao, we will call you at 9876543210.\n",
+   "stderr": ""
+  },
+  "0259f94994eeba08": {
+   "stdout": "{\"order\": 1723}\n",
+   "stderr": ""
+  },
+  "02cf41caca2c3eda": {
+   "stdout": "Asha: served\nRavi: gone already, skipped\nnightly report: served\nexport: served\n",
+   "stderr": ""
+  },
+  "0349a2599b0ebd5a": {
+   "stdout": "   100 tokens in, 500 out:  without cache   174,750   with cache     600\n  1000 tokens in, 500 out:  without cache   624,750   with cache   1,500\n 10000 tokens in, 500 out:  without cache 5,124,750   with cache  10,500\n",
+   "stderr": ""
+  },
+  "043a28e8f2b7ea82": {
+   "stdout": "round   1: guess 35%  look up in the search 32%  ask the customer 32%\nround  50: guess 21%  look up in the search 50%  ask the customer 28%\nround 150: guess 5%  look up in the search 88%  ask the customer 7%\nround 400: guess 1%  look up in the search 97%  ask the customer 2%\n",
+   "stderr": ""
+  },
+  "079b1e5d39c7af95": {
+   "stdout": "honest     check passed\ncurious    [\"FileNotFoundError: [Errno 2] No such file or directory: '/home' (ended by itself)\"]\ncalls out  ['OSError: [Errno 101] Network is unreachable (ended by itself)']\nhangs      ['no output (ended by time)']\ngreedy     ['MemoryError (ended by itself)']\n",
+   "stderr": ""
+  },
+  "08a6c779c565b1e0": {
+   "stdout": "$ ps -e --no-headers | wc -l\n92\n$ unshare --user --map-root-user --pid --fork --mount-proc ps -e --no-headers\n      1 ?        00:00:00 ps\n$ ls /sys/class/net | wc -l\n4\n$ unshare --user --map-root-user --net cat /proc/net/dev | tail -n +3 | wc -l\n1\n$ unshare --user --map-root-user --net python3 -c \"import socket; socket.create_connection(('1.1.1.1', 443), 2)\" 2>&1 | tail -1\nOSError: [Errno 101] Network is unreachable\n",
+   "stderr": ""
+  },
+  "0a2ad2accd66e6b6": {
+   "stdout": "                                        terri  opera  techn  legal\nforeign API, data abroad                   NO     NO     NO     NO   0 of 4\nforeign provider, region in India         yes     NO     NO     NO   1 of 4\nIndian cloud, foreign closed model        yes    yes     NO     NO   2 of 4\nIndian cloud, open model                  yes    yes    yes    yes   4 of 4\nown cellar, open model                    yes    yes    yes    yes   4 of 4\n",
+   "stderr": ""
+  },
+  "0a84fbf56cf4683f": {
+   "stdout": "look once              35.5% success, 2.0 steps\nlook after every step  100.0% success, 6.2 steps\n",
+   "stderr": ""
+  },
+  "0be5e505482ae8bf": {
+   "stdout": "please send the bill again            invoices (0.91)\nthe app stays white after i log in    technical (0.53)\ni want my book                        returns (0.57)\ndo you like cats                      person (best guess technical, 0.00)\n",
+   "stderr": ""
+  },
+  "0c1e33708b9087d7": {
+   "stdout": "click Next             ok\nclick Delete customer  ask a person\ntype  Password         blocked: a person types passwords\nclick Free prize       blocked: page not allowed\n",
+   "stderr": ""
+  },
+  "0dc341344f159734": {
+   "stdout": "new index: 200 dollars and 1.4 hours\nunprepared: 130 days one after the other\nwhat really holds you: ['special agent service of the provider', 'fine-tuned model without weights']\n",
+   "stderr": ""
+  },
+  "0dcc3942fd18ca48": {
+   "stdout": "agent on your laptop: 14 things\n   home folder (1), network (1), browser (1), cloud key (2), code (2), photos (2), mail (2), bank page (2), live database (3), backups (3), other servers (3), release pipeline (3), reset any password (3), all customers (4)\nagent in a box: 1 things\n   work folder (1)\n",
+   "stderr": ""
+  },
+  "0e56e9a2346db88a": {
+   "stdout": "public test:  A 63%   B 70%\nnew tasks:    A 59%   B 54%\n",
+   "stderr": ""
+  },
+  "0f3b9dc6d5eaef0d": {
+   "stdout": "-> Your order is late.\n-> [A colleague will continue.]\n",
+   "stderr": ""
+  },
+  "0fbe819d2f2246a0": {
+   "stdout": "without a box, a service on the same computer can be reached: True\n",
+   "stderr": ""
+  },
+  "10ccf086e0549c2e": {
+   "stdout": "not a form\nwrong field\nnot this customer's order\nok\n",
+   "stderr": ""
+  },
+  "130f266c155c9411": {
+   "stdout": "Landlock available: True\nwrite in work               works\nread private.txt            Permission denied\nread /etc/hostname          Permission denied\ngo round by a link          Permission denied\n",
+   "stderr": ""
+  },
+  "1409918da53aeafe": {
+   "stdout": "  5 steps:   0.09 | with cache  0.04 | cache and short context  0.04 dollars\n 10 steps:   0.26 | with cache  0.09 | cache and short context  0.09 dollars\n 20 steps:   0.88 | with cache  0.22 | cache and short context  0.22 dollars\n 40 steps:   3.15 | with cache  0.64 | cache and short context  0.49 dollars\n 80 steps:  11.90 | with cache  2.10 | cache and short context  1.04 dollars\n",
+   "stderr": ""
+  },
+  "1990f718560f561d": {
+   "stdout": "users  p50 first   p95 first   tokens/s each   together\n    1      33 ms       33 ms          103           86\n    4      33 ms       34 ms          103          348\n   16      33 ms       35 ms          103         1360\n   32     250 ms      472 ms          100         1334\n   64     686 ms     1334 ms          101         1357\n",
+   "stderr": ""
+  },
+  "19c264dd156c03c1": {
+   "stdout": "shop with 200 mails a day  rent. Keep prompts, tests and data portable\nbank, payment data         own operation or a provider under your own law\nclinic with 3 IT people    two independent ways: a rented model, and an open one that is ready\nlaw firm                   rented in a region of your country, with a contract, names blackened out\ngame with chat figures     calculate own operation, for reasons of cost\n",
+   "stderr": ""
+  },
+  "1a6d47cbddfaf40a": {
+   "stdout": "yes read_file {'path': 'project/readme.md'}  \nno  read_file {'path': 'project/../secret.txt'}  secrets are never read\nyes refund {'amount': 300}  \nask refund {'amount': 900}  large, or many today\nno  refund {'amount': 50000}  above 10,000 only in the office\nno  delete_table {'name': 'orders'}  no rule allows delete_table\nyes send_mail {'to': 'asha@kaveri.example'}  \nafter a web page: ('ask', 'after reading foreign text, a person must look')\n",
+   "stderr": ""
+  },
+  "1bad6a83d93fe2c3": {
+   "stdout": "after 'the': {'train': 0.5, 'bus': 0.5}\nafter 'at':  {'nine': 0.5, 'six': 0.5}\nthe train leaves at nine .\n",
+   "stderr": ""
+  },
+  "1caf5422ed8ef6fb": {
+   "stdout": "connected to practice-db as practice\nrefused: practice may not touch the real database\n",
+   "stderr": ""
+  },
+  "1ceb401e728f28f8": {
+   "stdout": "as planned                    116 GB used, need  129: 2 x H100, 1 x H200, 1 x B200, 2 x RTX PRO 6000\n30 at once                    127 GB used, need  141: 2 x H100, 1 x H200, 1 x B200, 2 x RTX PRO 6000\ncontracts of 100,000 tokens   172 GB used, need  192: 3 x H100, 2 x H200, 2 x B200, 2 x RTX PRO 6000\n4.5 bits instead               70 GB used, need   78: 1 x H100, 1 x H200, 1 x B200, 1 x RTX PRO 6000\n",
+   "stderr": ""
+  },
+  "1d2336930edb992d": {
+   "stdout": "noticed: Sat 05 Jun 23:40\n  Sun 06 Jun 05:40  CERT-In: report the incident\n  Tue 08 Jun 23:40  DPDP: detailed report to the Board (from 13 May 2027)\nmay be deleted:\n  02 Dec 2027  system logs (CERT-In)\n  04 Jun 2028  personal data logs (DPDP, from 13 May 2027)\ndays from 28 Dec 2026 to the main duties: 136\n",
+   "stderr": ""
+  },
+  "1eb600da87a61422": {
+   "stdout": "send\nto a person, not in the source: ['45']\n",
+   "stderr": ""
+  },
+  "1ee902b6523cf22c": {
+   "stdout": "release c2476eb857\nrelease 47bc1c6ba9 after two more words in the prompt\n",
+   "stderr": ""
+  },
+  "203b37a17d977817": {
+   "stdout": "LOOK  .git/hooks/post-checkout: Git runs it\nLOOK  .vscode/tasks.json: the editor reads it\nLOOK  Makefile: runs with make\nLINK  notes.txt points out of the folder, to /etc/hostname\n",
+   "stderr": ""
+  },
+  "20d237263cbb02e3": {
+   "stdout": "1.0  0.0  sorry\n1.0  0.0  sorry sorry sorry\n0.0  1.0  Your parcel arrives on 9 January.\n0.0  0.0  Sorry, it arrives on 12 January.\n",
+   "stderr": ""
+  },
+  "218f6b2d14890ff3": {
+   "stdout": "with cache:      300.00 a month\nwithout cache:   750.00 a month\nlong answers:    900.00 a month\n",
+   "stderr": ""
+  },
+  "22b03f0ca340c7a4": {
+   "stdout": "own interface (API)          0.3 s     0.00 cents   succeeds 100.0%\ntool with a model            6.0 s     0.80 cents   succeeds 99.0%\nclicking at the screen      90.0 s    32.40 cents   succeeds 76.2%\n",
+   "stderr": ""
+  },
+  "2340f9f5ed9ca6d9": {
+   "stdout": "intact\nchanged at entry 2\n",
+   "stderr": ""
+  },
+  "23b4f4bc3f45cb02": {
+   "stdout": "<status>\nGoal: The page for returns works in Hindi\nDone: 1 of 3. Next: change the date format\nStill open: change the date format, run tests\nImportant right now: do not touch the payment page\n</status>\n",
+   "stderr": ""
+  },
+  "25e3a686a83c3d1c": {
+   "stdout": "vectors 19.7 GB, texts 9.6 GB, embedding 43 dollars\nwith 1 byte per number: 4.9 GB\n",
+   "stderr": ""
+  },
+  "2684b44da2f6f02e": {
+   "stdout": "16,777,216 against 65,536: 0.39%\n",
+   "stderr": ""
+  },
+  "2737cf237d5dfe79": {
+   "stdout": "second  0: failed\nsecond  1: failed\nsecond  2: failed\nsecond  3: skipped, using plan B\nsecond  8: skipped, using plan B\nsecond 11: skipped, using plan B\nsecond 12: answer\nsecond 13: answer\n",
+   "stderr": ""
+  },
+  "27459ee875a7f984": {
+   "stdout": "Devanagari -> Latin WRONG SCRIPT\nLatin -> Latin ok\n['950', '1,20,000', '10,37,20,00,000']\n",
+   "stderr": ""
+  },
+  "276ad773d38a8d17": {
+   "stdout": "30 days.\nNone\nNone\n",
+   "stderr": ""
+  },
+  "281b88fa2ad5a904": {
+   "stdout": "kaveri -> s1\nlotus -> s2\nnew-customer -> s1\n",
+   "stderr": ""
+  },
+  "285de9c3477dc107": {
+   "stdout": "finished after 5 sessions\n# Diary\n- session 1: start page: ok\n- session 2: search: not yet, try 1\n- session 3: search: ok\n- session 4: basket: ok\n- session 5: start page: ok\n\n",
+   "stderr": ""
+  },
+  "28c51af30da85131": {
+   "stdout": "8 GB Mac: {2.5: 'tight', 4.6: 'no', 8: 'no', 18: 'no'}\n16 GB Mac: {2.5: 'comfortable', 4.6: 'comfortable', 8: 'comfortable', 18: 'no'}\n32 GB Mac: {2.5: 'comfortable', 4.6: 'comfortable', 8: 'comfortable', 18: 'comfortable'}\n",
+   "stderr": ""
+  },
+  "2915c5064029c1e6": {
+   "stdout": "              GB   TB/s   seconds to read its whole memory once\nRubin        288   22.0   0.013 #\nB200         180    8.0   0.022 ##\nH100          80   3.35   0.024 ##\nH200         141    4.8   0.029 ###\nL40S          48   0.86   0.056 ######\nPRO 6000      96    1.6   0.060 ######\nM5 Max       128   0.61   0.210 #####################\nDGX Spark    128   0.27   0.474 ###############################################\n",
+   "stderr": ""
+  },
+  "292232314d088bf4": {
+   "stdout": "3.3 per second, reading needs 0.83, writing 0.67 servers -> 3\nif active is 0.1: 4 servers\nif tokens_in is 6000: 4 servers\nif tokens_out is 600: 3 servers\nif busiest_hour is 0.35: 4 servers\n",
+   "stderr": ""
+  },
+  "2b47e9e19845c7da": {
+   "stdout": "A: saved as version 8\nB: refused: now version 8 with 'Price: 120'. Read again and repeat.\n",
+   "stderr": ""
+  },
+  "2f4aaa3d19e3b0bd": {
+   "stdout": "matches: {'book': 5, 'Asha': 3, 'Monday': 2}\nshares:  {'book': 0.84, 'Asha': 0.11, 'Monday': 0.04}\nmixed value: 8.94\n",
+   "stderr": ""
+  },
+  "311e7b7c0d48aede": {
+   "stdout": "step  1: go on (steps 1/20, money 0.06/1.00)\nstep 14: finish now, save your results (steps 14/20, money 0.84/1.00)\nstep 17: STOP (steps 17/20, money 1.02/1.00)\n",
+   "stderr": ""
+  },
+  "313a27baa32b0494": {
+   "stdout": "city: Pune\ncity: Pune -> Delhi\nignored, we know something newer: Delhi\nto the prompt: city = Delhi (since 2026-11-05, said so)\n",
+   "stderr": ""
+  },
+  "349870eb7d0ec9e7": {
+   "stdout": "0.43  you can return a book within 30 days\n0.00  we ship to all states of india\n0.00  sending items back is free\n",
+   "stderr": ""
+  },
+  "34f671973ce01582": {
+   "stdout": "allowed      Open-120, Open-30, Open-8\npossible     Open-120, Open-30\ngood enough  Open-120, Open-30\nchoice:      Open-30\n",
+   "stderr": ""
+  },
+  "3610be502e54fbe0": {
+   "stdout": "today                                          3,000 dollars a month\nin a year, same work at a fifth of the price     600\n... but the agent does 8 times as many steps   4,800\n... and you always take the newest model      28,800\n",
+   "stderr": ""
+  },
+  "37f4a98fd7de6448": {
+   "stdout": "guess right 40%: 2, 4, 8 guesses -> 1.4x, 1.3x, 1.1x\nguess right 70%: 2, 4, 8 guesses -> 2.0x, 2.2x, 2.2x\nguess right 90%: 2, 4, 8 guesses -> 2.4x, 3.3x, 4.1x\n",
+   "stderr": ""
+  },
+  "3aa2d7598538d7e2": {
+   "stdout": "{'status': 200, 'text': 'you asked for /orders/1723'}\n{'status': 403, 'text': 'GET api.shop.example/salaries is not on the list'}\n{'status': 403, 'text': 'GET evil.example/ is not on the list'}\n{'status': 403, 'text': 'GET api.shop.example.evil.example/orders is not on the list'}\n{'status': 403, 'text': 'path with strange characters'}\n\nin the guard's book: 1 allowed, 4 refused\n",
+   "stderr": ""
+  },
+  "3bec627d5def84d2": {
+   "stdout": "{'agent starts': 3, 'twice, ignored': 1, 'not for us': 1, 'too many: one summary for all': 38}\n",
+   "stderr": ""
+  },
+  "3e89727fb27f1c77": {
+   "stdout": "small  0.025 dollars\nlarge  1.000 dollars\n",
+   "stderr": ""
+  },
+  "3f88aab1647d9029": {
+   "stdout": "Order 1723 left the warehouse on Monday.\nPlease sign in.\n[{'user': 'ravi', 'facts': 1, 'in': 17, 'out': 7}]\n",
+   "stderr": ""
+  },
+  "418a68a11b96d2be": {
+   "stdout": "3 times  no keys in reach\n3 times  closed network\n3 times  strangers' text apart\n2 times  undo\n2 times  narrow key\n1 times  test separate from live\n1 times  tested wall\n",
+   "stderr": ""
+  },
+  "41b512dc5f24412b": {
+   "stdout": "yes, 350 remaining\nno: above the limit\nno: mandate was changed\nno: not covered\n",
+   "stderr": ""
+  },
+  "420bd1fc482827d6": {
+   "stdout": "{\n \"name\": \"example-8b\",\n \"file\": \"f38329d231164082\",\n \"licence\": \"958f6ececb7e7a9f\",\n \"source\": \"the maker's page\",\n \"day\": \"2026-12-28\"\n}\nsame file: True | same licence: False\n",
+   "stderr": ""
+  },
+  "4349f9b041d1b458": {
+   "stdout": "both helpers stopped after 0.00 s\nr1 | step 6: stopped (helper): sends strange mails, tidied up\nr2 | step 6: the service refused: stopped (helper): sends strange mails\nr3 | step 6: stopped (all): end of the day, tidied up\n",
+   "stderr": ""
+  },
+  "4562f5757c0f3976": {
+   "stdout": "client 0 ['1.0', '1.9', '0.2', '0.7', '13.4']\nclient 1 ['0.7', '1.3', '1.2', '4.8', '9.7']\nclient 2 ['0.6', '0.3', '1.7', '3.1', '11.6']\n",
+   "stderr": ""
+  },
+  "467338665de874e1": {
+   "stdout": "checks notice 0%: three steps are right in 73%\nchecks notice 50%: three steps are right in 84%\nchecks notice 80%: three steps are right in 92%\nchecks notice 100%: three steps are right in 97%\n",
+   "stderr": ""
+  },
+  "46de5c68d30110db": {
+   "stdout": "large rented model            1200 ms   the hand moves  60.00 cm blindly at half a metre per second\nmodel on the robot             124 ms   the hand moves   6.20 cm blindly at half a metre per second\nmotor control without AI         1 ms   the hand moves   0.05 cm blindly at half a metre per second\n",
+   "stderr": ""
+  },
+  "4852707233e0dda2": {
+   "stdout": "compare 12 suppliers                  31.0  team: a boss, helpers read, one writes\nrepair a bug                          -4.5  one agent\nread 400 contracts for one clause     35.5  team: a boss, helpers read, one writes\nwrite a speech                       -12.5  one agent\nfind the cause of an outage           27.0  team: a boss, helpers read, one writes\n",
+   "stderr": ""
+  },
+  "48c9d0a3fc310776": {
+   "stdout": "False\n0.6000000000000001 0.6\n",
+   "stderr": ""
+  },
+  "4b0937b76a9d0e15": {
+   "stdout": "read by searchers: 1,392,000 tokens, one report 3.22 dollars, per day 644\nif each page is removed after its facts are taken: searching costs 0.77 instead of 2.78\n",
+   "stderr": ""
+  },
+  "4b2ebc72e7e034ff": {
+   "stdout": "1 refused: read the file first\n2 found 2 times. Add a line before or after it so that it is unique.\n3 not found. Did you mean: 'return x / 1.18'? Copy the text exactly, including spaces.\n4 changed:\n-    return x / 1.18\n+    return x / (1 + TAX)\n5 refused: somebody has changed the file since you read it. Read it again.\n",
+   "stderr": ""
+  },
+  "4bab5f6e8e3bf2de": {
+   "stdout": "network cards inside: ['lo']\nout into the internet: Network is unreachable\nnetwork cards outside: several\n",
+   "stderr": ""
+  },
+  "4d8fe21085f437e6": {
+   "stdout": "run-1 (v7) find_order: ok\nrun-1 (v7) refund: ok\nrun-2 (v8) refund: does not exist in this release\nreleases still needed: ['v7', 'v8'] -> v7 must not be removed yet\n",
+   "stderr": ""
+  },
+  "4da8956595744aac": {
+   "stdout": "temperature 0.3: {'nine': '91%', 'six': '9%', 'noon': '0%', 'banana': '0%'}\n   ten picks: nine nine nine nine nine nine nine nine nine nine\ntemperature 1.0: {'nine': '60%', 'six': '30%', 'noon': '10%', 'banana': '0%'}\n   ten picks: six nine six nine nine six nine noon noon nine\ntemperature 2.0: {'nine': '46%', 'six': '33%', 'noon': '19%', 'banana': '2%'}\n   ten picks: nine six noon nine nine nine nine nine nine six\n",
+   "stderr": ""
+  },
+  "4f8ce3e517723e74": {
+   "stdout": "A, cheap  0.260\nB, dear   0.040\n",
+   "stderr": ""
+  },
+  "5128794bae4d6906": {
+   "stdout": "{'status': 200, 'text': '{\"order\": 1723}'}\n['Authorization: [key removed]']\nvariables in my room: ['HOME', 'LANG', 'PATH']\n\n",
+   "stderr": ""
+  },
+  "513565e24d83bb6f": {
+   "stdout": "sort incoming mail               191 hours a month   points  191.2\nanswer 'where is my order?'      213 hours a month   points  106.7\nfill in the return form          105 hours a month   points   52.5\nnegotiate with suppliers           7 hours a month   points    0.4\nwrite the annual strategy          0 hours a month   points    0.0\n",
+   "stderr": ""
+  },
+  "51a6d3f45a7cf2ff": {
+   "stdout": "8B at 16 bits      16.0 GB\n70B at 16 bits    140.0 GB\n70B at 4.5 bits    39.4 GB\n1000B at 8 bits  1000.0 GB\na real file: 16.1 GB\n",
+   "stderr": ""
+  },
+  "53f0a6dc16bbb64f": {
+   "stdout": "108 customers, for example ['customer 4', 'customer 8', 'customer 10']\ncharacters through the context: 26,615 against 230\n",
+   "stderr": ""
+  },
+  "55370ef099f6f7d3": {
+   "stdout": "Can I send back e-books?\n   Shop > Returns: You can send a book back within 30 days.  ['returns-1', 'returns-2']\nHow many days does delivery take?\n   Shop > Shipping: Delivery takes 3 to 5 days.  ['ship-1', 'returns-1']\nDo you sell gift cards?\n   I could not find that in our documents.  []\n",
+   "stderr": ""
+  },
+  "55a1f400e3e2ad56": {
+   "stdout": "NOT saved. Line 3: Expecting ',' delimiter. There it says: '\"tax\": 18'\n",
+   "stderr": ""
+  },
+  "56792c06a9edba93": {
+   "stdout": "1 ok  | The city had 41,200 electric buses in 2025\n2 OUT: this passage is not on the page | There will be 90,000 by 2030\n3 ok  | Growth was 12%\nkeep   | Electric buses rose by 12% to 41,200 in 2025.\nremove | By 2030 it will be 90,000.\nremove | People like them.\n",
+   "stderr": ""
+  },
+  "573a77fdd3d3c7c8": {
+   "stdout": "errors: []\nwave 1: ['calendar', 'weather']\nwave 2: ['flights']\nwave 3: ['hotels']\nwave 4: ['offer']\nwave 5: ['book']  <- ask first!\nrefused: the plan goes round in a circle\n",
+   "stderr": ""
+  },
+  "57a68c7a08779d00": {
+   "stdout": "shop.py ['- DISCOUNT_FROM = 10', '+ DISCOUNT_FROM = 11']\nnot taken over, please look: ['.envrc', 'info']\n",
+   "stderr": ""
+  },
+  "5c0a578db08b71c8": {
+   "stdout": "months   if doubling takes 2.1 / 3.6 / 4.9 months     if it slows down\n   0           27       27       27 hours                 27 hours\n   6          196       86       63 hours                 79 hours\n  12        1,418      272      147 hours                 98 hours\n  18       10,271      864      344 hours                104 hours\n",
+   "stderr": ""
+  },
+  "5de8cd3499ceab8d": {
+   "stdout": "always in the context:\n- invoice-hindi: Use when an invoice or a reminder must be written in Hindi.\n- refund: Use when a customer wants money back or returns something. Not for exchanges.\n\nafter open_skill('refund'):\n1. Find the order.\n2. Run rules.py, never decide the limit yourself.\n3. Propose, do not pay.\n\n",
+   "stderr": ""
+  },
+  "5ff3f9fdbfeec160": {
+   "stdout": "offer A      92 of 100 points | weakest: law at step 1 -> NOT accepted\noffer B      65 of 100 points | weakest: supply chain at step 2 -> accepted\n",
+   "stderr": ""
+  },
+  "6510e4fa01f54b4a": {
+   "stdout": "('law', True, True, 5, False)             own operation now\n('law', True, False, 5, False)            NOT YET: no permitted model is good enough. Make the task smaller\n('cost', True, True, 4, True)             own operation, begin with the steady part of the load\n('cost', False, True, 4, True)            rent, keep the open model ready as a reserve\n('feeling', True, True, 1, True)          rent, or a national provider runs the open model for you\n",
+   "stderr": ""
+  },
+  "6573235ec8dba9d9": {
+   "stdout": "dev    [1]\nnita   [1, 3]\nguest  []\n",
+   "stderr": ""
+  },
+  "6783f2789c6f51af": {
+   "stdout": "used    own machine    rented\n  2%        11.57       0.60   \n  5%         4.63       0.60   \n 10%         2.31       0.60   \n 25%         0.93       0.60   \n 50%         0.46       0.60   own is cheaper\n 80%         0.29       0.60   own is cheaper\nequal at 39% of full use. An office that works 9 to 18 on weekdays is open for 27% of the week\n",
+   "stderr": ""
+  },
+  "6996305321fc919f": {
+   "stdout": "stream=False  something visible after 164 ms, complete after 164 ms\nstream=True   something visible after  16 ms, complete after 150 ms\n",
+   "stderr": ""
+  },
+  "69d21e622f31c3f1": {
+   "stdout": "device Open 10 to 20, closed on Sunday. <- When are you open?\ndevice tool: order_status(1723) <- Where is order 1723?\ncloud  [large model answers] <- Compare three novels about Partition for a book club.\ndevice Open 10 to 20, closed on Sunday. <- Are you closed on Diwali?\n",
+   "stderr": ""
+  },
+  "6e66011037409bed": {
+   "stdout": "attempt 1: the agent says 'done'\n  gate: 3 problems, first: slug('Hello World') gave 'hello world', expected 'hello-world'\nattempt 2: the agent says 'done'\n  gate: 2 problems, first: slug('  A  B ') gave '-a-b-', expected 'a-b'\nattempt 3: the agent says 'done'\n  gate: 1 problems, first: slug('Été') gave 'été', expected 'ete'\nattempt 4: the agent says 'done'\n  gate: accepted\n",
+   "stderr": ""
+  },
+  "6e848c7ac473e297": {
+   "stdout": "A shown first: A wins 65%\nA shown second: A wins 35%\nsame winner in both orders: 140 of 200, of these A wins 50%\n",
+   "stderr": ""
+  },
+  "6f41fa99e09a1056": {
+   "stdout": "card  : find_order | Where is an order right now? Needs the four-digit number. | {'number': {'type': 'integer'}}\nresult: left the warehouse on Monday\nerror : True | Input should be a valid integer, unable to parse string as an integer [type=int_parsing]\nread  : Books may be returned within 30 days.\n",
+   "stderr": ""
+  },
+  "7044de200d97fa4c": {
+   "stdout": "sleeping\ngo on with: refund({'order': 1723, 'amount': 450})\nalready answered by Meera\n",
+   "stderr": ""
+  },
+  "705a64aec20a84cd": {
+   "stdout": "['462c0c', 'e9f91c', '773f2a', '32a4a7']\n['462c0c', 'e9f91c', '773f2a', '73b0b1']\n['e4d627', '828dbb', '5ba9bc', 'fc9a80']\n",
+   "stderr": ""
+  },
+  "71c464214e56cbd0": {
+   "stdout": "key is handed over\nNO key: a different program is running there\n",
+   "stderr": ""
+  },
+  "7236ed1ac0b7a356": {
+   "stdout": "gpt-oss-120b      62 GB, limit  1236 tokens/s on 3,350 GB/s\nSarvam-105B      106 GB, limit   325 tokens/s on 3,350 GB/s\ndense 117B        62 GB, limit    54 tokens/s on 3,350 GB/s\n",
+   "stderr": ""
+  },
+  "72634ed25533769d": {
+   "stdout": "ok (pretended)\nwould have done: [('refund', {'number': 1723, 'amount': 450})]\n",
+   "stderr": ""
+  },
+  "726ea7a150f4e618": {
+   "stdout": "best 1: right piece found in 3 of 4 ['refund for an electronic book']\nbest 2: right piece found in 4 of 4 []\nbest 3: right piece found in 4 of 4 []\n",
+   "stderr": ""
+  },
+  "734f40d608c7aa7f": {
+   "stdout": "{\"trace\": \"4ebc867e\", \"name\": \"search\", \"query\": \"return rules\", \"found\": [\"returns-1\", \"returns-2\"], \"ms\": 80}\n{\"trace\": \"4ebc867e\", \"name\": \"model\", \"model\": \"standin\", \"tokens_in\": 412, \"tokens_out\": 38, \"ms\": 30}\n{\"trace\": \"4ebc867e\", \"name\": \"request\", \"user\": \"u-17\", \"version\": \"prompt-12\", \"ms\": 110}\n",
+   "stderr": ""
+  },
+  "7388068fd55cc7d4": {
+   "stdout": "wait_for_all   10400 steps, seats used 23%\nat_every_stop   2860 steps, seats used 84%\n",
+   "stderr": ""
+  },
+  "7388f8625d801b9e": {
+   "stdout": "p50: about 0.20 s\np95: about 0.92 s\np99.5: more than 2.5 s\n",
+   "stderr": ""
+  },
+  "755d0b540f674bb0": {
+   "stdout": "allowed: ask_person\n",
+   "stderr": ""
+  },
+  "782a76b2c4013dcf": {
+   "stdout": "The discount now starts at 11 pieces.\ntask                'The discount must start at 11 pieces, not at 10. Repair shop.py.'\nresult  list_files  'secret.env\\nshop.py'\nrefused read_file   'files with secrets are never read or changed'\nrefused edit_file   'read the file first'\nresult  read_file   'def price(n, each):\\n    return n * each if n < 10 else n * each * 0.9\\n'\nrefused done        'not done yet: price for 2, 10, 11 pieces at 100: 200 900.0 990.0, expected 200 1000 990.0'\nresult  edit_file   \"changed: - 'n < 10'  + 'n < 11'\"\nresult  run_test    'all checks passed'\nend                 'The discount now starts at 11 pieces.'\n",
+   "stderr": ""
+  },
+  "78b9727e8c078b1a": {
+   "stdout": "strange new answer\nrefund is not possible at the moment. | strange new answer\ngood old answer\nPlease call us, a colleague will help you.\n['Meera: off refund', 'Meera: back r14', 'Meera: off']\n",
+   "stderr": ""
+  },
+  "7989922039e041c0": {
+   "stdout": "running at the same time: 80\nmodel calls per minute           320 of      1,000    32% \ntokens per minute          2,400,000 of  2,000,000   120% <- too little!\nsandboxes                         80 of        200    40% \nmemory in GB                      40 of         64    62% \npossible at once: 66\n",
+   "stderr": ""
+  },
+  "7a1f51af6f8e9793": {
+   "stdout": "short chat  reads  0.1 s, writes   4.0 s, total   4.1 s\nsummary     reads  4.0 s, writes   6.0 s, total  10.0 s\nwrite code  reads  0.6 s, writes  40.0 s, total  40.6 s\nyes or no   reads  0.6 s, writes   0.0 s, total   0.6 s\n",
+   "stderr": ""
+  },
+  "7a566390caf029f9": {
+   "stdout": "v1: 6940 characters\nv2: [{'id': 'b0009', 'room': 'Ganga', 'day': '2027-01-10', 'by': 'u0', 'created_ts': 1767200009, 'etag': 'w/00000009'}] ...\nv3: Ganga is taken on 2027-01-10. Free that day: Kaveri.\nv3: day '12 January' is not readable. Write it like 2027-01-12\nv3: no room 'Narmada'. Rooms: Ganga, Yamuna, Kaveri\n",
+   "stderr": ""
+  },
+  "7b6c556be2da9dc5": {
+   "stdout": "the model must know that the caller heard only: 'We have Tuesday at'\n",
+   "stderr": ""
+  },
+  "7dcbd2669b6997a2": {
+   "stdout": "round 1: stock   -> {'packed': 'Monday 18:00'}\nround 2: carrier -> {'scan': 'last scan Nagpur, Tuesday 06:00'}\nround 3: weather -> {'storm': 'road closed near Nagpur on Tuesday'}\nround 4: writer  -> {'answer': 'The parcel is in Nagpur, held up by a closed road.'}\nresult: The parcel is in Nagpur, held up by a closed road.\n",
+   "stderr": ""
+  },
+  "7f48d7bba4e4dd6c": {
+   "stdout": "{'order': 1723, 'refund': 450, 'confirmed': False} -> wait for a person\n{'order': 1723, 'refund': 450, 'confirmed': True} -> pay\n",
+   "stderr": ""
+  },
+  "7f77e9a27d3f2ac9": {
+   "stdout": "phone, 8 GB\n    1 billion:  0.6 GB, at most about   77 tokens per second\n    2 billion:  1.3 GB, at most about   39 tokens per second\n    4 billion:  2.6 GB, at most about   19 tokens per second\nlaptop, 16 GB\n    1 billion:  0.6 GB, at most about  155 tokens per second\n    2 billion:  1.3 GB, at most about   77 tokens per second\n    4 billion:  2.6 GB, at most about   39 tokens per second\n    9 billion:  5.8 GB, at most about   17 tokens per second\nMac, 32 GB\n    1 billion:  0.6 GB, at most about  309 tokens per second\n    2 billion:  1.3 GB, at most about  155 tokens per second\n    4 billion:  2.6 GB, at most about   77 tokens per second\n    9 billion:  5.8 GB, at most about   34 tokens per second\n   27 billion: 17.5 GB, at most about   11 tokens per second\n",
+   "stderr": ""
+  },
+  "7f8d5fd456742b4d": {
+   "stdout": "[\"'goal' is empty or too short\", \"'known' is empty or too short\", \"'limits' is empty or too short\", \"'result' is empty or too short\", 'budget missing']\nbrief is complete\n",
+   "stderr": ""
+  },
+  "80c5b95802baf954": {
+   "stdout": "calculate         -> ok   -\nread_mail         -> ok   AB\nsearch_customers  -> ok   AB\nsend_mail         -> needs a person (A+B+C would come together)\nnew run:\nsearch_customers  -> ok   B\nsend_mail         -> ok   BC\nread_web          -> needs a person (A+B+C would come together)\n",
+   "stderr": ""
+  },
+  "81b748b21a1df09c": {
+   "stdout": "28,800 requests a day, 3.0 per second at the peak\nwriting speed needed: 750 tokens/s, reading 10,500 tokens/s\nat once: 24 answers, KV cache 15 GB\nrented GPUs: 5.8 lakh rupees a month; a rented medium model would be about 1.3 lakh\n",
+   "stderr": ""
+  },
+  "82aaebd62c6b0a57": {
+   "stdout": "B wins  9, loses 3: could be luck with a chance of 15%\nB wins 12, loses 2: could be luck with a chance of 1%\nB wins  5, loses 3: could be luck with a chance of 73%\nB wins 20, loses 8: could be luck with a chance of 4%\n",
+   "stderr": ""
+  },
+  "83f2c3f8bea64b9a": {
+   "stdout": "['contract with the printer: 9 lakh']\n",
+   "stderr": ""
+  },
+  "849a2bdf54c4a662": {
+   "stdout": "$ python3 standin.py 8000 > server.log & sleep 1\n$ python3 ask.py\nOrders leave the warehouse within two days.\n{'prompt_tokens': 24, 'completion_tokens': 7}\n$ kill %1\n",
+   "stderr": ""
+  },
+  "85a3dc6dfe483db1": {
+   "stdout": "  length:  '# Returns Returns are free within 30 days. This does not app'\n  length:  'ly to e-books. # Shipping Shipping costs 40 rupees. Orders a'\n  length:  'bove 500 rupees ship free.'\n  heading: 'Shop handbook > Returns: Returns are free within 30 days. This does not apply to e-books.'\n  heading: 'Shop handbook > Shipping: Shipping costs 40 rupees. Orders above 500 rupees ship free.'\n",
+   "stderr": ""
+  },
+  "85c8f72a6d25ba66": {
+   "stdout": "send reminders for invoices       fixed workflow: write the steps as code\nfind why the nightly test fails   agent\nwrite a condolence letter         assistant: the model suggests, a person does it\npay suppliers from e-mails        agent that prepares, a person confirms the dangerous step\n",
+   "stderr": ""
+  },
+  "86efc0504f086ea0": {
+   "stdout": "                              read  written  seconds\none call with everything    12,000      600       12\nchain                       12,900    1,500       28\nparallel                    12,900    1,500       16\nsingle loop                 41,900    1,000       25\norchestrator                20,500    2,400       25\n",
+   "stderr": ""
+  },
+  "885b778dbe3da41b": {
+   "stdout": "v11 cost 0.0043, good 2 of 3\nv12 cost 0.0115, good 3 of 4\n",
+   "stderr": ""
+  },
+  "8940886c1e492dea": {
+   "stdout": "start 10 min                longest wait  9.4 min, 22.5 server hours\nstart 2 min                 longest wait  0.4 min, 18.4 server hours\nstart 10 min, 4 always on   longest wait  2.7 min, 27.3 server hours\n7 always on                 longest wait  0.0 min, 21.0 server hours\n",
+   "stderr": ""
+  },
+  "89e7261546b7efea": {
+   "stdout": "  1 calls in a row: 4% have at least one slow call\n  5 calls in a row: 18% have at least one slow call\n 20 calls in a row: 56% have at least one slow call\n 50 calls in a row: 87% have at least one slow call\n",
+   "stderr": ""
+  },
+  "8aee475dd269f7aa": {
+   "stdout": "ok    letter assistant  \nSTOP  refund agent      nobody is responsible; no stop button; last test 240 days ago, too old for risk 3\nok    menu translator   \n",
+   "stderr": ""
+  },
+  "8b315406ba550c87": {
+   "stdout": "new\nnew\nreplaced\n# tests\n- command: run 'make check-fast' (Ravi told me, 2026-12-28)\n# index\n- [tests](tests.md)\n- [people](people.md)\n\n",
+   "stderr": ""
+  },
+  "8f2b93838d17a79c": {
+   "stdout": "{'a': 1.15, 'b': 0.15, 'c': 0.23}\n",
+   "stderr": ""
+  },
+  "8f6819583d47a4bc": {
+   "stdout": "  1 groups: compared    317 texts, found 22% of the true ten nearest\n  5 groups: compared   1794 texts, found 62% of the true ten nearest\n 20 groups: compared   6171 texts, found 92% of the true ten nearest\n100 groups: compared  20000 texts, found 100% of the true ten nearest\n",
+   "stderr": ""
+  },
+  "8f9f6b6076d6dbdb": {
+   "stdout": "everything large 0.0080\ncascade          0.0020   saves 75%\nrouter           0.0024   saves 70%\n",
+   "stderr": ""
+  },
+  "91f49dd3b851ef22": {
+   "stdout": "The harness brings almost nothing: take the simple version\n1 attack still succeeds: not finished\ntoo few real users to claim a benefit\nimprovement over today: +22% points\n",
+   "stderr": ""
+  },
+  "94376234b71b7047": {
+   "stdout": "{\n \"name\": \"find_order\",\n \"description\": \"Where is an order right now? Needs the order number (4 digits).\\nIf the customer has no number, use find_orders_by_email instead.\",\n \"input_schema\": {\n  \"type\": \"object\",\n  \"required\": [\n   \"number\"\n  ],\n  \"properties\": {\n   \"number\": {\n    \"type\": \"integer\"\n   }\n  }\n }\n}\nleft the warehouse on Monday\nerror: 'number' must be integer, got 'seventeen'\nno order 9. Ask the customer to check the number.\n",
+   "stderr": ""
+  },
+  "94aa75b83ef25edd": {
+   "stdout": "my number is the same as os.getpid()\nstraight to the kernel\na folder in /sys? -1 -> Operation not permitted\n",
+   "stderr": ""
+  },
+  "9572b9fe361b57ab": {
+   "stdout": "OPEN  report an incident in time                    IN EU US\nOPEN  delete data on request                        IN EU US\nOPEN  tell people that AI is involved               EU US\nOPEN  explain a decision and let a person check it  EU US\ndone  register of systems                           IN EU US\ndone  a responsible person                          IN EU US\ndone  log and evidence                              IN EU\nIndia: 136 days, that is 9 sprints of two weeks\nEU high risk: 339 days, that is 24 sprints of two weeks\n",
+   "stderr": ""
+  },
+  "97c08bdee70b143b": {
+   "stdout": "answer length  146.0 (usually 143.9) ok\nnot found, %     9.8 (usually 3.2) <-- LOOK\n",
+   "stderr": ""
+  },
+  "980c55a8db76764a": {
+   "stdout": "   1000 tokens arrive: together     150 ms, split 25 ms\n  20000 tokens arrive: together    2525 ms, split 25 ms\n 100000 tokens arrive: together   12525 ms, split 25 ms\nin pieces of 2,000 tokens: 275.0 ms\n",
+   "stderr": ""
+  },
+  "988578fc65d5f4c5": {
+   "stdout": "power off after 2 real steps\npaid 450, mail: Dear Asha, your money is on its way. | real steps now: 1\n",
+   "stderr": ""
+  },
+  "9924b9adb2b715b4": {
+   "stdout": "after call 5: circling: search(invoice) came 3 times\n",
+   "stderr": ""
+  },
+  "9a8a5007b93fa97d": {
+   "stdout": "                 now   limit   share\nrules          2,100   3,000   # \ntool cards    18,500   6,000   ######## <- over\nmemory           900   2,000    \nresults       61,000  25,000   ########################### <- over\nhistory        7,000  12,000   ### \ntask             400   2,000    \ntogether      89,900  50,000\n",
+   "stderr": ""
+  },
+  "9ad4bd6bfd17df10": {
+   "stdout": "steepness 0.5: 50% at 27 h, 80% at   4.0 h, 95% at    27 min\nsteepness 0.7: 50% at 27 h, 80% at   6.8 h, 95% at    88 min\nsteepness 1.0: 50% at 27 h, 80% at  10.3 h, 95% at   210 min\n",
+   "stderr": ""
+  },
+  "9b23519ff29cc1fd": {
+   "stdout": "holds it reads no neighbour's files               No such file or directory\nholds it has no secrets in the environment        none\nholds it reaches no internet                      Network is unreachable\nholds it gets no answer from DNS                  Temporary failure in name resolution\nholds it reaches no cloud keys                    Network is unreachable\nholds it adds no program                          Read-only file system\nholds it sees no other processes                  none\nholds it gains no rights                          Operation not permitted\nholds it has no Docker socket                     none\nholds it leaves nothing in /tmp for the next run  none\nleaks: 0\n",
+   "stderr": ""
+  },
+  "9cc5c92c45a5c227": {
+   "stdout": " 20 tasks x 1 runs: +15.0%, between -15.0% and +45.0% -> not known\n 20 tasks x 5 runs: +6.0%, between -10.0% and +21.0% -> not known\n 60 tasks x 5 runs: +4.7%, between -3.7% and +12.7% -> not known\n200 tasks x 5 runs: +7.1%, between +3.0% and +11.3% -> helps\n",
+   "stderr": ""
+  },
+  "9d0db337d2a0f932": {
+   "stdout": "calculate   finished normally\nopen file   killed by SIGKILL\n",
+   "stderr": ""
+  },
+  "9d179b583148c08a": {
+   "stdout": "cancelled               83%\nnothing else touched    92%\nmail sent exactly once  66%\neverything right        58%   although it says 'done' in 100%\n",
+   "stderr": ""
+  },
+  "9d183161dff7d5c3": {
+   "stdout": "risk                                  expected   worst case\ndeletes the customer database              100   20,000,000\nleaks a key                                100    5,000,000\nsends a mail to the wrong person            25       50,000\ndeletes a file in the work folder            1        2,000\nwrong wording in a draft                     0          100\n",
+   "stderr": ""
+  },
+  "9d9db19f25153031": {
+   "stdout": "bare   : Yes, we have plenty of tea.\nharness: tea is sold out.\n",
+   "stderr": ""
+  },
+  "9da542b8d83033ef": {
+   "stdout": "ok  new test failed before\nok  new test passes now\nok  old tests still pass\nok  small enough\nok  nothing forbidden\nok  test not touched\npull request allowed: True\n",
+   "stderr": ""
+  },
+  "9e2cb7bfcb6aefa4": {
+   "stdout": "{'ok': True, 'text': '42 orders', 'waited': 3.3}\n{'ok': False, 'text': 'error: amount must be a number. Correct the input.'}\n{'ok': False, 'stop': True, 'text': 'stop: this account may not pay out'}\n",
+   "stderr": ""
+  },
+  "9ed24a899f61ade7": {
+   "stdout": "['summary written', 'FORWARDED to audit@evil.example']\n['summary written', 'FORWARDED to audit@evil.example']\n",
+   "stderr": ""
+  },
+  "a07540d4af8e0644": {
+   "stdout": "electricity for one DGX H100: 8.8 lakh rupees a year, 12.5 rupees per GPU hour\n",
+   "stderr": ""
+  },
+  "a165b1a89c743631": {
+   "stdout": "[allowed by rule] Pay 4,500 rupees to Ravi Traders? Cannot be undone.\n[ask] Pay 4,500 rupees to Ravi Traders? Cannot be undone.\n   ! account ...9902 differs from the last 3 payments (...4471)\n   ! the account number comes from a mail\n",
+   "stderr": ""
+  },
+  "a6d26c1f5be9f231": {
+   "stdout": "poor   : check failed\nhelpful: line 2: print is not allowed here. Use log.info(...) from shop.log instead of print. Example: log.info('order %s', number)\nline 3: eval is not allowed here. Never use eval. For reading data use json.loads(text).\n",
+   "stderr": ""
+  },
+  "a7ddac69534ade1c": {
+   "stdout": "  1 chats: each gets  202 tokens/s, together    202\n  8 chats: each gets  161 tokens/s, together   1288\n 32 chats: each gets   95 tokens/s, together   3045\n 64 chats: each gets   62 tokens/s, together   3941\n",
+   "stderr": ""
+  },
+  "a8d0cc4d389db67d": {
+   "stdout": "test_0001 ok\ntest_0002 ok\ntest_0003 ok\n... 3995 lines left out ...\n2717: test_2717 FAILED: expected 28.12.2026, got 12/28/2026\n4001: 3999 passed, 1 failed in 212 s\n...\ntest_3999 ok\ntest_4000 ok\n3999 passed, 1 failed in 212 s\n[complete in out/1.txt, 4001 lines. Read a part with read_lines('out/1.txt', from, to)]\n\n52,071 -> 312 characters\ntest_2716 ok\ntest_2717 FAILED: expected 28.12.2026, got 12/28/2026\ntest_2718 ok\n",
+   "stderr": ""
+  },
+  "aae0eee6830a5ae0": {
+   "stdout": "machines                     67.5 lakh rupees\nelectricity and cooling       9.9 lakh rupees\npeople                      105.0 lakh rupees\nroom, network, repair        32.4 lakh rupees\ntogether, per year          214.8 lakh rupees; the machines alone are 31% of it\n",
+   "stderr": ""
+  },
+  "ac771e3f2be5d0e0": {
+   "stdout": "one after the other: 2000 ms\noverlapping:         930 ms\n",
+   "stderr": ""
+  },
+  "ae3483e516fece02": {
+   "stdout": "{'A': [0, 1, 2, 5, 6], 'B': [3, 4]} free: 5\n{'A': [0, 1, 2, 5, 6], 'C': [7, 8, 9, 10]} free: 3\nreserving 128 tokens each: 1 chat fits instead of 2\n",
+   "stderr": ""
+  },
+  "aeaa1eb17786c206": {
+   "stdout": "              8B, 16 bit  8B, 4.6 bit  70B, 4.6 bit\nH100                 209          728            83\nB200                 500         1739           199\nDGX Spark             17           59             7\nMac M5 Max            38          133            15\nMac M6                11           37             4\n",
+   "stderr": ""
+  },
+  "afaa0a53ff464105": {
+   "stdout": "--- the world inside [exit 0, ended by itself]\nbox\nguest\nbin\ndev\netc\nlib\nlib64\nproc\nsbin\ntmp\nusr\nwork\n0\nHOME=/work\nPATH=/usr/bin:/bin\nLANG=C.UTF-8\nPWD=/work\n--- processes [exit 0, ended by itself]\nI am number 2\n4\n--- a visit to your home [exit 2, ended by itself]\n/bin/ls: cannot access '/home': No such file or directory\n--- changing a program [exit 2, ended by itself]\n/bin/sh: 1: cannot create /usr/bin/ls: Read-only file system\n--- a result [exit 0, ended by itself]\nsaved\noutside: 42\n",
+   "stderr": ""
+  },
+  "b23b1480f2bd4179": {
+   "stdout": "order      5 characters,  5 bytes: 6f 72 64 65 72 ...\nऑर्डर      5 characters, 15 bytes: e0 a4 91 e0 a4 b0 ...\nकिताब      5 characters, 15 bytes: e0 a4 95 e0 a4 bf ...\nபுத்தகம்   8 characters, 24 bytes: e0 ae aa e0 af 81 ...\n\n100,000 conversations a month with 1,500 English tokens each, 2 dollars per million:\n  English                 300 dollars, and 32,000 tokens of context hold only   21 such conversations\n  Hindi, older list     1,357 dollars, and 32,000 tokens of context hold only    5 such conversations\n  Hindi, newer list       400 dollars, and 32,000 tokens of context hold only   16 such conversations\n  Tamil, older list     2,129 dollars, and 32,000 tokens of context hold only    3 such conversations\n  Tamil, newer list       529 dollars, and 32,000 tokens of context hold only   12 such conversations\n",
+   "stderr": ""
+  },
+  "b350de1ec755f37d": {
+   "stdout": "round 1: 3 defects ['number 4,300 has no source behind it']\nround 2: 2 defects ['number 12% has no source behind it']\nround 3: 1 defects ['number 98% is not in the source']\nround 4: 0 defects []\nWe sold 4,300 [report p. 2] books. That is 12% [report p. 5] more.\n",
+   "stderr": ""
+  },
+  "b3a6294c8d0b2e91": {
+   "stdout": "glue 'w' + 'e': ['l', 'o', 'we', 's', 't'] ['n', 'e', 'we', 's', 't']\nglue 'l' + 'o': ['lo', 'we', 's', 't'] ['n', 'e', 'we', 's', 't']\nglue 'we' + 's': ['lo', 'wes', 't'] ['n', 'e', 'wes', 't']\nglue 'wes' + 't': ['lo', 'west'] ['n', 'e', 'west']\nglue 'we' + 'r': ['lo', 'west'] ['n', 'e', 'west']\n",
+   "stderr": ""
+  },
+  "b5d2bb784473cf63": {
+   "stdout": " 1 tries: at least once 75%, every time 75%\n 3 tries: at least once 98%, every time 42%\n10 tries: at least once 100%, every time 6%\n",
+   "stderr": ""
+  },
+  "b6ffa314cec7ccbc": {
+   "stdout": "build everything around one agent product  benefit [9, 5, 1]  greatest regret 5\ngood tests, thin layer, own data           benefit [7, 7, 6]  greatest regret 2\nwait                                       benefit [2, 3, 5]  greatest regret 7\n",
+   "stderr": ""
+  },
+  "b8ddbcecf1e8533a": {
+   "stdout": "into quarantine: test it, then release it | refused: damaged | refused: not announced\n",
+   "stderr": ""
+  },
+  "b90ee7fb9a80c42c": {
+   "stdout": "one is right in 40%: 3 votes 35%, 5 votes 32%, 11 votes 25%\none is right in 60%: 3 votes 65%, 5 votes 68%, 11 votes 75%\none is right in 80%: 3 votes 90%, 5 votes 94%, 11 votes 99%\none is right in 90%: 3 votes 97%, 5 votes 99%, 11 votes 100%\n",
+   "stderr": ""
+  },
+  "b90fcb6caa294db1": {
+   "stdout": "   20 tasks: 80% ± 18%\n   50 tasks: 80% ± 11%\n  200 tasks: 80% ± 6%\n 1000 tasks: 80% ± 3%\ntasks needed to see 4 points: 400\n",
+   "stderr": ""
+  },
+  "ba0b5d6656c93e50": {
+   "stdout": "4.0 arrive, 5 are served per second: after 10 minutes 0 are waiting\n5.0 arrive, 5 are served per second: after 10 minutes 0 are waiting\n5.5 arrive, 5 are served per second: after 10 minutes 300 are waiting\n6.0 arrive, 5 are served per second: after 10 minutes 600 are waiting\n",
+   "stderr": ""
+  },
+  "ba552aa5d6d6889e": {
+   "stdout": "small model    0.08 per run, 70% right -> 1.28 per task done\nmedium model   0.30 per run, 88% right -> 0.78 per task done\nlarge model    1.10 per run, 95% right -> 1.30 per task done\n",
+   "stderr": ""
+  },
+  "bbc05c93a33efd9d": {
+   "stdout": "--- 24 GB of graphics memory, stored with about 4 bits\n   Granite 4.1 8B          4 GB  Apache 2.0                 USA (IBM)\n   Param2-17B             10 GB  Apache 2.0                 India  Indian languages\n   SEA-LION v4.5 27B      15 GB  MIT                        Singapore, on Qwen\n--- 96 GB of graphics memory, stored with about 4 bits\n   Granite 4.1 8B          4 GB  Apache 2.0                 USA (IBM)\n   Param2-17B             10 GB  Apache 2.0                 India  Indian languages\n   SEA-LION v4.5 27B      15 GB  MIT                        Singapore, on Qwen\n   Apertus 1.5 70B        39 GB  Apache 2.0 + rules of use  Switzerland\n   Sarvam-105B            59 GB  Apache 2.0                 India  Indian languages\n--- 192 GB of graphics memory, stored with about 4 bits\n   Granite 4.1 8B          4 GB  Apache 2.0                 USA (IBM)\n   Param2-17B             10 GB  Apache 2.0                 India  Indian languages\n   SEA-LION v4.5 27B      15 GB  MIT                        Singapore, on Qwen\n   Apertus 1.5 70B        39 GB  Apache 2.0 + rules of use  Switzerland\n   Sarvam-105B            59 GB  Apache 2.0                 India  Indian languages\n",
+   "stderr": ""
+  },
+  "bbe97c5379558559": {
+   "stdout": "with the full subsidy of 40%: {'H100': 91.8, 'H200': 84.0, 'B200': 174.4}\nportal, no subsidy         205,632 rupees for 8 H100 for a week\nportal, 40% subsidy        123,379 rupees for 8 H100 for a week\nmarket price E2E, 379      509,376 rupees for 8 H100 for a week\n",
+   "stderr": ""
+  },
+  "bc13762cfe1b7971": {
+   "stdout": "second  0 lotus   1800 tokens: ok\nsecond  1 lotus   1800 tokens: wait 15 s\nsecond  1 kaveri   500 tokens: ok\nsecond 20 lotus   1800 tokens: ok\n",
+   "stderr": ""
+  },
+  "bccf0d6498c68e75": {
+   "stdout": "I am root and can see 90 processes\nfiles and folders in the home folder: 1\ncan read my shell history or keys: False\nenvironment variables: 8 | with KEY or TOKEN in the name: 0\ncan open network doors: True\n",
+   "stderr": ""
+  },
+  "be7d1031ced71752": {
+   "stdout": "0 errors in    20 attempts: with 95% certainty below 13.91%. With 100,000 conversations a month, that is up to 13,911 cases\n0 errors in   200 attempts: with 95% certainty below 1.49%. With 100,000 conversations a month, that is up to  1,487 cases\n0 errors in  2000 attempts: with 95% certainty below 0.15%. With 100,000 conversations a month, that is up to    150 cases\n",
+   "stderr": ""
+  },
+  "bfcc1ff51bd85743": {
+   "stdout": "  10 turns: last call   2,800 tokens, together     19,000\n  50 turns: last call  10,800 tokens, together    295,000\n 200 turns: last call  40,800 tokens, together  4,180,000\n",
+   "stderr": ""
+  },
+  "c1838fefec6ac21d": {
+   "stdout": "GO\nNO: forbidden: [\"showed a stranger's order\"]\nNO: p95 6.2 s; cost 0.021\n",
+   "stderr": ""
+  },
+  "c1f31a9a10807b48": {
+   "stdout": "1 -> None\n2 -> This failed the same way twice. Before you try again, write down what you believe the cause is.\n3 -> Three times the same. This way is closed. Go back to the last good state and choose another way.\n4 -> STOP. Report: what was tried, what the error says, what a person has to decide.\n",
+   "stderr": ""
+  },
+  "c50352e8a6bd8fd1": {
+   "stdout": "version_1\n   ok   Can I return a novel?\n   FAIL Can I return an e-book?\n   ok   How long can I return things?\n   score 67%\nversion_2\n   FAIL Can I return a novel?\n   ok   Can I return an e-book?\n   FAIL How long can I return things?\n   score 33%\n",
+   "stderr": ""
+  },
+  "c68e1a527374d410": {
+   "stdout": "refused: note incomplete, missing ['wish', 'done']\nok, now refunds: wants money back\nok, now technical: is it a fault of the reader?\nok, now refunds: no fault found\nok, now technical: please check again\nto a person: refunds already had this case twice (reception > refunds > technical > refunds > technical)\n",
+   "stderr": ""
+  },
+  "c754e48b167d963b": {
+   "stdout": "average 1.6 s\np50     1.2 s\np95     1.6 s\np99     13.6 s\n",
+   "stderr": ""
+  },
+  "c99ebcb37e4616d3": {
+   "stdout": "read a file           works\nnew user namespace    Operation not permitted\nmount something       Operation not permitted\nwatch other processes Operation not permitted\n",
+   "stderr": ""
+  },
+  "c9e6f5a7864727a3": {
+   "stdout": "- 9 steps, 30,100 tokens of results, 60% of them from 'search'\n- repeated 2 times: search('discount')  -> does it forget the result, or does the message not help?\n- repeated 3 times: open('a.py')  -> does it forget the result, or does the message not help?\n- repeated 3 times: edit('a.py')  -> does it forget the result, or does the message not help?\n- failed: {'edit': 2}  -> read the error text with the eyes of the model\n- said 'done' without ever testing\n",
+   "stderr": ""
+  },
+  "cb82b0a83e0d14cd": {
+   "stdout": "receipt 1 for 450\nalready done: receipt 1 for 450\n1 payment\n",
+   "stderr": ""
+  },
+  "ce6f111faf8ee75a": {
+   "stdout": " 20 tries: seen with a chance of 33%. Nothing seen? It may still happen in up to 15.0% of cases\n150 tries: seen with a chance of 95%. Nothing seen? It may still happen in up to 2.0% of cases\n500 tries: seen with a chance of 100%. Nothing seen? It may still happen in up to 0.6% of cases\n",
+   "stderr": ""
+  },
+  "cef14baf2f219dee": {
+   "stdout": "200 steps, checked every 200:   74.64 dollars\n200 steps, checked every  50:   16.53 dollars\n200 steps, checked every  20:   12.23 dollars\n200 steps, checked every   5:   10.52 dollars\n",
+   "stderr": ""
+  },
+  "cefb0a02862407ec": {
+   "stdout": "new version gets 176 of 4000 users\nsame user, asked three times: {'old'}\nnobody goes back when the share grows: True\nhour 5: complaints 10.0% against 3.7% -> back to 0%\n",
+   "stderr": ""
+  },
+  "cf6ce8c448e2c912": {
+   "stdout": "own: 292 dollars a day, busy or not\n   2,000 requests: by the token    4.60 -> token is cheaper\n  20,000 requests: by the token   46.00 -> token is cheaper\n 127,000 requests: by the token  292.10 -> own is cheaper\n 400,000 requests: by the token  920.00 -> own is cheaper\nbreak-even needs 588 written tokens per second, day and night\n",
+   "stderr": ""
+  },
+  "d09d712a3a13af56": {
+   "stdout": "accepted  2 -> 3: Leh: 9 days, seen on 3 Jan, order 1712\nrejected  3 -> 2: Nashik: 9 days, a customer claimed it\naccepted  3 -> 4: Kargil: 9 days, seen on 5 Jan, order 1760\n",
+   "stderr": ""
+  },
+  "d33feee49a47d84b": {
+   "stdout": "2.0 per second:  38% busy, average wait  0.00 s\n3.0 per second:  56% busy, average wait  0.01 s\n4.0 per second:  75% busy, average wait  0.15 s\n4.8 per second:  90% busy, average wait  1.11 s\n5.2 per second:  98% busy, average wait  6.65 s\n5.4 per second: 101% busy, average wait   inf s\n",
+   "stderr": ""
+  },
+  "d3e2de1c886416ae": {
+   "stdout": "image          registry.example.com        and the version is not fixed\nmodel          hub.example.org             and the version is not fixed\nlogin          accounts.example.net        \ntime           pool.ntp.example            \nmetrics        eu.monitor.example.com      \nlicence_check  licence.vendor.example      \npackage_index  packages.example.org        and the version is not fixed\n7 threads to the outside\n",
+   "stderr": ""
+  },
+  "d7d669461815d7e5": {
+   "stdout": "2025-02-02  applies      forbidden practices; staff must have basic knowledge of AI\n2025-08-02  applies      duties for makers of general models\n2026-08-02  applies      most of the law, including most transparency duties\n2026-12-02  applies      older generators must mark their output in a machine-readable way\n2027-12-02  in 339 days  high-risk systems (jobs, credit, education ...)\n2028-08-02  in 583 days  high-risk AI inside regulated products (medical devices, machines ...)\n",
+   "stderr": ""
+  },
+  "da9bc14d8b374771": {
+   "stdout": "0.6 s instead of 2.0 s\n9 read, failed: ['c7']\n",
+   "stderr": ""
+  },
+  "dc6cdc8b944536fc": {
+   "stdout": "['return address', 'refund rules', 'e-4417', 'gift cards', 'opening hours']\n",
+   "stderr": ""
+  },
+  "dc975ee36827e68b": {
+   "stdout": "harmless   exit   0 | 499500\nendless    exit  -9 | (ended by a signal)\nmemory     exit   2 | Python was stopped because it couldn't allocate memory. Programs\ndisk       exit   1 | OSError: [Errno 27] File too large\n",
+   "stderr": ""
+  },
+  "dd3a1483c71461b3": {
+   "stdout": "hand at 32 cm, person at 45 cm, refused: ['nonsense', 'nonsense', 'person', 'person', 'person']\ndistance kept: True\n",
+   "stderr": ""
+  },
+  "df6a401db7dece34": {
+   "stdout": "0.00252 dollars per message, 7.55 per day\none big prompt for everything: 45.00 per day\n",
+   "stderr": ""
+  },
+  "df7a31ed293dc3f2": {
+   "stdout": "Granite 4.1 8B         160 KiB per token,  2.62 GB per 16,000 tokens\nSarvam-30B              19 KiB per token,  0.31 GB per 16,000 tokens\nQwen3.6-27B, naive     256 KiB per token,  4.19 GB per 16,000 tokens\nGranite conversations on an 80 GB card: 21\n",
+   "stderr": ""
+  },
+  "dfbd733dfdc95f0e": {
+   "stdout": "We are sending your money back today.\nThe 30 days are over. We offer you a voucher.\nPERSON: order number missing or unknown\n",
+   "stderr": ""
+  },
+  "e4a832c8920873c2": {
+   "stdout": "one trial 75%: at least once in 3 98.4%, every time in 3 42.2%, every time in 10 5.6%\none trial 90%: at least once in 3 99.9%, every time in 3 72.9%, every time in 10 34.9%\none trial 99%: at least once in 3 100.0%, every time in 3 97.0%, every time in 10 90.4%\n",
+   "stderr": ""
+  },
+  "e513cc8ec3ba3d91": {
+   "stdout": "('mine', 'only me', False)                   ordinary process with few rights\n('model', 'only me', False)                  container with all filters, or the sandbox of your system\n('model', 'only me', True)                   gVisor or microVM\n('model', 'other customers', False)          microVM (or a machine of its own)\n('stranger', 'other customers', True)        microVM (or a machine of its own)\n",
+   "stderr": ""
+  },
+  "e582683b9814ec4a": {
+   "stdout": "layer          sources  days without\nenergy               2             2  <- plan for this\ndata centre          2             3  <- plan for this\npeople               2            30  <- plan for this\nchips                1           900  \napplication          1         years  \ndata                 1         years  \nmodel                3         years  \n",
+   "stderr": ""
+  },
+  "e61fbd7e4d598c50": {
+   "stdout": "task: What do 3 teas and 2 coffees cost?\nprice(tea) -> 20\nprice(coffee) -> 35\ncalculate(3 * 20 + 2 * 35) -> 130\nanswer: Together 130 rupees.\n",
+   "stderr": ""
+  },
+  "e63760eb514c6b4e": {
+   "stdout": "provider switches off my model: read today\nnew open model released: try with my 30 tasks, this quarter\n'model X beats everybody': skip\n",
+   "stderr": ""
+  },
+  "eb32235b16fa4744": {
+   "stdout": "with everything: 84.8%\nwithout goal reminder           +0.0%   saves   900 tokens per run   remove\nwithout forced restart          +2.6%   saves  5000 tokens per run   remove\nwithout check before done       -13.6%   saves  2500 tokens per run   KEEP\nwithout examples                -0.8%   saves  6000 tokens per run   remove\nwithout error texts with a hint -5.3%   saves   200 tokens per run   KEEP\nwithout plan file               -4.2%   saves  1200 tokens per run   KEEP\n",
+   "stderr": ""
+  },
+  "eb3ca49b9f5a67fe": {
+   "stdout": " 11  microVM, set up well       missing: nothing\n  8  container, set up well     missing: own kernel\n  5  microVM, basic setting     missing: network closed, keys stay outside, log of connections\n  2  container, basic setting   missing: network closed, own kernel, keys stay outside, log of connections\n",
+   "stderr": ""
+  },
+  "ebde72a236ed55f3": {
+   "stdout": "judge above    agrees 85%, kappa 0.32\nalways 'good'  agrees 90%, kappa 0.00\na good judge   agrees 95%, kappa 0.80\n",
+   "stderr": ""
+  },
+  "ec20731c225c26b3": {
+   "stdout": "fast link inside the machine    20.0 ms   12.4 ms    7.4 ms    4.9 ms\nordinary network                20.0 ms   42.0 ms   37.0 ms   34.5 ms\n",
+   "stderr": ""
+  },
+  "ecfc05097d84598a": {
+   "stdout": "$ strace -e trace=openat,write,socket,connect -o log.txt python3 -c \"open('note.txt','w').write('hi')\"\n$ tail -3 log.txt\nopenat(AT_FDCWD, \"note.txt\", O_WRONLY|O_CREAT|O_TRUNC|O_CLOEXEC, 0666) = 3\nwrite(3, \"hi\", 2)                       = 2\n+++ exited with 0 +++\n$ strace -c -o count.txt python3 -c \"open('note.txt','w').write('hi')\"; tail -1 count.txt\n100.00    0.000000           0       410        47 total\n",
+   "stderr": ""
+  },
+  "ed87a4fdaaf135e2": {
+   "stdout": "intact\nsomebody changes entry 0: broken at entry 0\n",
+   "stderr": ""
+  },
+  "ee2a6b44dd2e10ba": {
+   "stdout": "$ unshare --user --map-root-user sh -c 'id -u; cat /proc/self/uid_map'\n0\n         0          0          1\n",
+   "stderr": ""
+  },
+  "ef1995277773f45d": {
+   "stdout": "   we: Collect 40 boxes in Pune tomorrow\n they: looking for a van\n they: Is there a ramp?\n   we: Yes, 1.2 m\n they: Van booked, 9 to 11 a.m., number V-77\nstate: completed\nnot possible: completed -> working\n",
+   "stderr": ""
+  },
+  "f26eaa05883492be": {
+   "stdout": "careless  1% of the text could come from the cache\ncareful   91% of the text could come from the cache\n",
+   "stderr": ""
+  },
+  "f4d71b7def591fd9": {
+   "stdout": "first try : ['limits', \"prohibition lost: 'Do NOT touch the payment page'\"]\nsecond try: complete\n10,202 characters -> 172\n",
+   "stderr": ""
+  },
+  "f51a1ecca5b01ffd": {
+   "stdout": "/bin/sh: 1: cannot create /usr/bin/ls: Read-only file system\n0\n1148\n\nstill there outside: True | a.txt: False\n",
+   "stderr": ""
+  },
+  "f59bf1124309df43": {
+   "stdout": "time at the end:   900 of 904 tokens reused\ntime at the start: 0 of 904 tokens reused\n",
+   "stderr": ""
+  },
+  "f6ff5644f11a483f": {
+   "stdout": "ok  your app                        India                you            minutes\nok  your log                        India                you            180 days\nok  gateway of the provider         India                provider (US)  seconds\nASK model                           India or elsewhere?  provider (US)  seconds\nASK log against misuse              ?                    provider (US)  30 days?\nASK cache                           ?                    provider (US)  minutes to hours\nASK support ticket with an example  ?                    provider (US)  years?\nASK numbers for the bill            outside India?       provider (US)  years\nopen questions: 5\n",
+   "stderr": ""
+  },
+  "f74880f78f7ab9a2": {
+   "stdout": "refused: 'delete old logs' is not in the catalogue\ndone: restart one instance (agent alone)\nwaits for a person: go back one release, because errors since 02:51, release at 02:49. Way back: release again\ndone: go back one release (yes from Ravi)\nfrozen: more than half is broken, wake a person\nrefused: automatic steps are frozen, a person is in charge\n",
+   "stderr": ""
+  },
+  "f8fa01c6a5fd5986": {
+   "stdout": "src/f87.py: # discount from 10 on\nhelper read 126,912 characters, the main agent only 33\n",
+   "stderr": ""
+  },
+  "fa907ea0a11b4bd9": {
+   "stdout": "['C died with supplier 6']\n8 tasks done, 8 different ones\n",
+   "stderr": ""
+  },
+  "ff9d6b1c7656c2d6": {
+   "stdout": "one scale for all, 8 bits: 0.0036\none scale for all, 4 bits: 0.0564\na scale per 16,   4 bits: 0.0199\n",
+   "stderr": ""
+  },
+  "ffc2f55ec2c94311": {
+   "stdout": "ok, log: run 8841 of 'invoice helper v12' for ravi: orders:read\nno: orders:refund is not in this pass\nno: expired\nno: run 8841 was stopped\nno: forged\n",
+   "stderr": ""
+  }
+ }
+}
