@@ -1,6 +1,6 @@
 ::: trace Watch the code around a model catch a mistake
 ```python run
-def toy_model(notes):                 # a stand-in, not a real model
+def toy_model(notes):  # stand-in, not a real model
     if "refused" in notes[-1]:
         return ("ask_person", 4999)
     return ("refund", 4999)

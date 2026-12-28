@@ -8,12 +8,12 @@ Dollars per million tokens: read, read from the cache, written. Ordinary rate, w
 
 | Provider | Large | Medium | Small | Source |
 |---|---|---|---|---|
-| **OpenAI** | GPT-6.3 Astra 8 / 0.40 / 40 | GPT-6.2 Sol 2 / 0.10 / 10 | GPT-6 Luna 0.10 / 0.01 / 0.50 | [Prices](https://developers.openai.com/api/docs/pricing?lang=en) |
-| **Anthropic** | Fable 5.2 8 / 0.20 / 40 and Opus 5.6 4 / 0.20 / 20 | Sonnet 5.6 2 / 0.10 / 10 | Haiku 5.5 0.10 / 0.01 / 0.50 | [Prices](https://platform.claude.com/docs/en/about-claude/pricing?hsLang=en) |
-| **Google** (copy of 26 October) | Gemini 4 Argon 4 / 0.20 / 20 | 3.8 Flash 0.75 / 0.075 / 3.75, **double from 1 January 2027** | 3.1 Flash-Lite 0.25 / 0.025 / 1.50 | [Prices](https://ai.google.dev/pricing?authuser=55) |
-| **xAI** | Grok 4.7 2 / 0.50 / 6 | Grok 4.3 1.25 / 0.20 / 2.50 | | [Prices](https://docs.grok.com/developers/pricing.md) |
-| **DeepSeek** (off-peak) | V4 Pro 0.66 / 0.022 / 1.98 | | V4.1 Flash 0.15 / 0.003 / 0.60 | [Prices](https://api-docs.deepseek.com/quick_start/pricing) |
-| **Mistral** | Large 4 0.70 / 0.07 / 2.10 | | 5 Nano 0.105 / 0.0125 / 0.30 | [Prices](https://docs.mistral.ai/inference/pricing) |
+| **OpenAI** | GPT-6.3 Astra:<br>8 / 0.40 / 40 | GPT-6.2 Sol:<br>2 / 0.10 / 10 | GPT-6 Luna:<br>0.10 / 0.01 / 0.50 | [Prices](https://developers.openai.com/api/docs/pricing?lang=en) |
+| **Anthropic** | Fable 5.2:<br>8 / 0.20 / 40<br>Opus 5.6:<br>4 / 0.20 / 20 | Sonnet 5.6:<br>2 / 0.10 / 10 | Haiku 5.5:<br>0.10 / 0.01 / 0.50 | [Prices](https://platform.claude.com/docs/en/about-claude/pricing?hsLang=en) |
+| **Google** (copy of 26 October) | Gemini 4 Argon:<br>4 / 0.20 / 20 | 3.8 Flash:<br>0.75 / 0.075 / 3.75, **double from 1 January 2027** | 3.1 Flash-Lite:<br>0.25 / 0.025 / 1.50 | [Prices](https://ai.google.dev/pricing?authuser=55) |
+| **xAI** | Grok 4.7:<br>2 / 0.50 / 6 | Grok 4.3:<br>1.25 / 0.20 / 2.50 | | [Prices](https://docs.grok.com/developers/pricing.md) |
+| **DeepSeek** (off-peak) | V4 Pro:<br>0.66 / 0.022 / 1.98 | | V4.1 Flash:<br>0.15 / 0.003 / 0.60 | [Prices](https://api-docs.deepseek.com/quick_start/pricing) |
+| **Mistral** | Large 4:<br>0.70 / 0.07 / 2.10 | | 5 Nano:<br>0.105 / 0.0125 / 0.30 | [Prices](https://docs.mistral.ai/inference/pricing) |
 
 What the table hides:
 

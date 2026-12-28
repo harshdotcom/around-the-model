@@ -85,6 +85,10 @@
    "stdout": "  5 steps:   0.09 | with cache  0.04 | cache and short context  0.04 dollars\n 10 steps:   0.26 | with cache  0.09 | cache and short context  0.09 dollars\n 20 steps:   0.88 | with cache  0.22 | cache and short context  0.22 dollars\n 40 steps:   3.15 | with cache  0.64 | cache and short context  0.49 dollars\n 80 steps:  11.90 | with cache  2.10 | cache and short context  1.04 dollars\n",
    "stderr": ""
   },
+  "18b0963205e7e8a4": {
+   "stdout": "allowed: ask_person\n",
+   "stderr": ""
+  },
   "1990f718560f561d": {
    "stdout": "users  p50 first   p95 first   tokens/s each   together\n    1      33 ms       33 ms          103           86\n    4      33 ms       34 ms          103          348\n   16      33 ms       35 ms          103         1360\n   32     250 ms      472 ms          100         1334\n   64     686 ms     1334 ms          101         1357\n",
    "stderr": ""
@@ -407,10 +411,6 @@
   },
   "7388f8625d801b9e": {
    "stdout": "p50: about 0.20 s\np95: about 0.92 s\np99.5: more than 2.5 s\n",
-   "stderr": ""
-  },
-  "755d0b540f674bb0": {
-   "stdout": "allowed: ask_person\n",
    "stderr": ""
   },
   "782a76b2c4013dcf": {
