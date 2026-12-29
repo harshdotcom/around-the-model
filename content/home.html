@@ -1,13 +1,17 @@
-<section class="hero"><div class="wrap">
-<div><h1>The model is one box. Learn to build the rest.</h1>
+<section class="hero"><div class="wrap hg"><div class="ht">
+<h1>The model is one box. Learn to build the rest.</h1>
 <p class="lead">AI system design, agents, harness engineering, sandboxes, deployment and sovereign AI, from first principles. Small programs you type yourself, sums you do by hand, and facts with a date on them.</p>
 <div class="cta"><a class="btn" href="tokens.html">Start with lesson 1</a><a class="btn quiet" href="roadmap.html">See the full plan</a></div></div>
-{{trace}}
-</div></section>
-<section class="band alt"><div class="wrap two"><div><h2>Small steps, real output</h2>
-<p>Each lesson starts with a small problem. Then comes a picture, a few lines of Python you type yourself, and the idea behind them. Capacity and cost are worked out with a pencil first and checked by a program after. Nothing needs a paid account: the models in the examples are small stand-ins, and the page says so.</p>
-<ul class="nums"><li><b>{{lessons}}</b>lessons in seven parts</li><li><b>{{examples}}</b>examples, all run</li><li><b>{{sources}}</b>sources, all linked</li></ul></div>
-{{loop}}</div></section>
+<div class="hm">{{look:rings}}{{look:picks}}</div></div></section>
+<section class="band alt stage"><div class="wrap">{{trace}}</div></section>
+<section class="band"><div class="wrap two"><div><h2 class="big">Small steps, real output</h2>
+<p>Each lesson starts with a small problem. Then comes a picture, a few lines of Python you type yourself, and the idea behind them. Capacity and cost are worked out with a pencil first and checked by a program after. Nothing needs a paid account: the models in the examples are small stand-ins, and the page says so.</p></div>
+{{loop}}</div><div class="wrap">
+<ul class="nums"><li><b>{{lessons}}</b>lessons in seven parts</li><li><b>{{examples}}</b>examples, all run</li><li><b>{{sources}}</b>sources, all linked</li></ul></div></section>
 {{sprints}}
-<section class="band alt"><div class="wrap two"><div><h2>Size it yourself</h2><p>Three calculators for memory and speed, for renting against buying, and for queues. They use the same formulas that you work out by hand in part 2.</p><p><a class="btn quiet" href="calculator.html">Open the calculators</a></p></div>
-<div><h2>Which pattern fits?</h2><p>The pattern finder lists every agent pattern of this course: what it is for, what it costs, how it fails, and what to try first.</p><p><a class="btn quiet" href="patterns.html">Open the pattern finder</a></p></div></div></section>
+<section class="band alt"><div class="wrap"><div class="size"><div><h2 class="big">Size it yourself</h2><p>Three calculators for memory and speed, for renting against buying, and for queues. They use the same formulas that you work out by hand in part 2.</p><p><a class="btn" href="calculator.html">Open the calculators</a></p></div>
+<div class="mini"><p class="ml" id="ml1">Parameters</p><div class="seg" role="group" aria-labelledby="ml1" data-k="p"><button type="button" data-v="8" aria-pressed="true">8 billion</button><button type="button" data-v="30" aria-pressed="false">30 billion</button><button type="button" data-v="70" aria-pressed="false">70 billion</button></div>
+<p class="ml" id="ml2">Bits for each one</p><div class="seg" role="group" aria-labelledby="ml2" data-k="b"><button type="button" data-v="4" aria-pressed="false">4</button><button type="button" data-v="8" aria-pressed="false">8</button><button type="button" data-v="16" aria-pressed="true">16</button></div>
+<p class="sum" aria-live="polite"><b>16 GB</b><span>8 billion × 16 bits ÷ 8 bits in a byte</span></p><p class="mn">That is only the <a href="weights-memory.html">weights</a>. Conversations need <a href="kv-cache.html">memory of their own</a>.</p></div></div></div></section>
+<section class="band"><div class="wrap two top2"><div><h2 class="big">Which pattern fits?</h2><p>The pattern finder lists every agent pattern of this course: what it is for, what it costs, how it fails, and what to try first.</p><p><a class="btn" href="patterns.html">Open the pattern finder</a></p></div>
+{{look:ask}}</div></section>

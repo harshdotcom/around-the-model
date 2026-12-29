@@ -58,7 +58,8 @@ is private. (Only GitHub Enterprise Cloud can limit who sees one.)
 | `projects/harness` | A small agent harness |
 | `projects/box` | A sandbox for Linux with a guarded door to the network |
 | `projects/robot` | A tiny robot world |
-| `assets/` | Style, script and fonts |
+| `assets/` | Style (base.css, look.css), script and fonts |
+| `tools/look.mjs` | The look of this course: title pictures, home sections, chapter pages |
 | `tools/` | The build, the drawing tool and the checker |
 | `verified/` | What every example really printed |
 

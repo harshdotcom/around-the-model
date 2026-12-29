@@ -83,6 +83,8 @@
       btn.onclick = () => { if (done[id]) delete done[id]; else done[id] = 1; store.set('atm-done', done); draw(); paint(); }; draw();
     }
     if ($('.review', el)) withData(review);
+    if ($('.orbit', el)) orbit(el);
+    spy(el);
     if ($('.calc', el)) calculators(el);
     paint();
   }
@@ -133,6 +135,40 @@
       if (first) { score(q.dataset.q || q.id, ok); after?.(ok); first = false; }
       if (ok) { $('.why', q).hidden = false; $$('.opts button', q).forEach(x => x.disabled = x !== b); }
     });
+  }
+  // home: the rings, the map of finished lessons, and the first sum of part 2
+  let sky;
+  function orbit(el) {
+    const light = (svg, n) => $$('.r', svg).forEach(r => r.classList.toggle('on', r.classList.contains('r' + n)));
+    const map = $('#map', el), picks = $$('.hm .picks button', el), say = $('#rsay', el);
+    const pick = n => {
+      light(map, n); picks.forEach(b => b.setAttribute('aria-pressed', b.dataset.n === String(n)));
+      const b = picks[n - 1], a = doc.createElement('a'), sm = doc.createElement('span'); a.href = (single ? '#' : '') + 'part-' + n + (single ? '' : '.html'); a.textContent = b.dataset.t; sm.textContent = b.dataset.l + ' lessons'; say.replaceChildren(a, sm);
+    };
+    picks.forEach(b => b.onclick = () => pick(+b.dataset.n));
+    $$('.r', map).forEach((r, i) => r.addEventListener('click', () => pick(i + 1)));
+    // finished lessons are filled in on every ring
+    const stops = $$('.stop', el), NS = 'http://www.w3.org/2000/svg';
+    [map, $('.sky .rings', el)].forEach(svg => stops.forEach((st, i) => {
+      const ids = $('.prog', st).dataset.part.split(' '), base = $$('.r', svg)[i], c = 2 * Math.PI * base.getAttribute('r'), len = c / ids.length;
+      ids.forEach((id, k) => { if (!done[id]) return; const t = doc.createElementNS(NS, 'circle'); t.setAttribute('class', 'rd'); t.setAttribute('r', base.getAttribute('r')); t.setAttribute('stroke-dasharray', `${len - 3.4} ${c - len + 3.4}`); t.setAttribute('stroke-dashoffset', -k * len); t.style.pointerEvents = 'none'; base.parentNode.append(t); });
+    }));
+    // beside the parts, the ring of the part you are reading lights up
+    sky?.disconnect();
+    if (window.IntersectionObserver) { sky = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) light($('.sky .rings', el), e.target.dataset.n); }), { rootMargin: '-45% 0px -50% 0px' }); stops.forEach(s => sky.observe(s)); }
+    const v = { p: 8, b: 16 }, sum = $('.sum', el);
+    $$('.seg', el).forEach(g => $$('button', g).forEach(b => b.onclick = () => {
+      $$('button', g).forEach(x => x.setAttribute('aria-pressed', x === b)); v[g.dataset.k] = +b.dataset.v;
+      $('b', sum).textContent = v.p * v.b / 8 + ' GB'; $('span', sum).textContent = `${v.p} billion \u00d7 ${v.b} bits \u00f7 8 bits in a byte`;
+    }));
+  }
+  // marks the section you are reading in the list beside the text
+  let spying;
+  function spy(el) {
+    spying?.disconnect(); const links = $$('.toc a', el); if (!links.length || !window.IntersectionObserver) return;
+    const at = new Map(links.map(a => [doc.getElementById(a.getAttribute('href').slice(1).split('--').pop()), a]));
+    spying = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { links.forEach(a => a.removeAttribute('data-here')); at.get(e.target).setAttribute('data-here', ''); } }), { rootMargin: '-90px 0px -65% 0px' });
+    at.forEach((a, h) => h && spying.observe(h));
   }
   // Leitner boxes: a right answer moves a question to a longer gap, a wrong one back to today.
   const gaps = [0, 1, 3, 7, 16, 35], day = () => { const d = new Date(); return Math.floor((d - d.getTimezoneOffset() * 6e4) / 864e5); };
